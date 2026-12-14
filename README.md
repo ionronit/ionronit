@@ -2,7 +2,7 @@
 
 ## about
 
-BSIT student at Our Lady of Fatima University (Antipolo) and web developer building with PHP, MySQL and JavaScript. Cisco-certified in CCNA and Cybersecurity. Exploring machine learning through portfolio projects. Open to internships.
+21-year-old web developer building with PHP, MySQL and JavaScript. Cisco-certified in CCNA and Cybersecurity. Exploring machine learning through portfolio projects. Open to internships.
 
 📍 Antipolo, Philippines · ✉️ [ao.orbisoaaron@gmail.com](mailto:ao.orbisoaaron@gmail.com) · 💼 [linkedin.com/in/ionronit](https://www.linkedin.com/in/ionronit)
 
